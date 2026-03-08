@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Code Explainer</title>
+  </head>
+
+  <body>
+    <div id="app">
+      <main class="app" aria-label="AI Code Explainer">
+        <header class="header">
+          <h1 class="title">AI Code Explainer</h1>
+          <p class="subtitle">Explain your code in simple terms</p>
+        </header>
+
+        
+        <section class="panel panel--input" aria-label="Code input">
+          <div class="panel__header">
+            <h2 class="panel__title">Input</h2>
+            <p class="panel__hint">Paste your code and choose a mode.</p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="code-input">Your code</label>
+            <textarea
+              id="code-input"
+              class="input-textarea"
+              placeholder="Paste your code here…"
+              rows="10"
+              spellcheck="false"
+              autocomplete="off"
+            ></textarea>
+          </div>
+
+          <div class="controls" aria-label="Actions">
+            <div class="controls__left">
+              <label class="field__label" for="mode-select">Mode</label>
+              <select id="mode-select" class="select-mode">
+                <option value="beginner">Beginner</option>
+                <option value="senior">Senior</option>
+                <option value="debug">Debug</option>
+                <option value="refactor">Refactor</option>
+              </select>
+            </div>
+
+            <div class="controls__right">
+              <button id="explain-button" class="btn btn--primary" type="button">
+                Explain
+              </button>
+              <button id="stop-button" class="btn btn--ghost" type="button" disabled>
+                Stop
+              </button>
+            </div>
+          </div>
+
+          <div id="message" class="msg" role="status" aria-live="polite"></div>
+        </section>
+
+        
+        <section class="panel panel--output" aria-label="Explanation output">
+          <div class="panel__header">
+            <h2 class="panel__title">Output</h2>
+            <p class="panel__hint">The explanation will appear here.</p>
+          </div>
+
+          
+          <article id="result" class="result" aria-live="polite"></article>
+        </section>
+      </main>
+    </div>
+    
+
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
