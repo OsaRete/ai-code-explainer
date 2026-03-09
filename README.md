@@ -1,3 +1,7 @@
+## Live Demo
+
+[View the app on Vercel](https://ai-code-explainer-sand.vercel.app)
+
 # AI Code Explainer
 
 AI Code Explainer is a small web project that explains pieces of code in different modes depending on the developer's needs.
